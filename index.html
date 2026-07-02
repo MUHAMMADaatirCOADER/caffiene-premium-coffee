@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Caffeine - Premium Coffee</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logoside">
+            <h2 class="logo">caffeine</h2>
+        </div>
+        <nav class="nav-list">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+        </nav>
+        <div class="loginButton">
+            <button class="login" id="loginBtn">Login</button>
+            <button class="sign-up" id="signupBtn">Sign Up</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1 class="heroHeading">Start Your Day With The <br> Perfect Brew</h1>
+        <p class="heroText">Freshly roasted beans delivered straight to your doorstep.<br>Experience the rich aroma of handpicked premium coffee blends.</p>
+    </section>
+
+    <section class="featured-coffee">
+        <h2 class="section-head">Featured Coffee</h2>
+        <p class="HeadP">Fresh Brewed with Premium Beans.</p>
+        <div class="feature">
+            <div class="f1" data-name="Latte" data-price="5.99">
+                <div class="img-container">
+                    <img src="latte.jfif" alt="Latte" class="Fimg">
+                </div>
+                <h3 class="coffee-name">Latte</h3>
+                <p class="star">⭐⭐⭐⭐</p>
+                <p class="price">$5.99</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="f2" data-name="Matcha" data-price="6.85">
+                <div class="img-container">
+                    <img src="macha.jfif" alt="Matcha" class="Fimg">
+                </div>
+                <h3 class="coffee-name">Matcha</h3>
+                <p class="star">⭐⭐⭐⭐⭐</p>
+                <p class="price">$6.85</p>
+                <button class="order">Order Now</button>
+            </div>
+            <div class="f3" data-name="Espresso" data-price="4.99">
+                <div class="img-container">
+                    <img src="Espresso.jfif" alt="Espresso" class="Fimg">
+                </div>
+                <h3 class="coffee-name">Espresso</h3>
+                <p class="star">⭐⭐⭐⭐</p>
+                <p class="price">$4.99</p>
+                <button class="order">Order Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-us">
+        <h1 class="sec2-h">Why Choose Us</h1>
+        <p class="sec2-p">We are dedicated to delivering the best coffee experience with quality, passion and care.</p>
+
+        <div class="sec2-cards">
+            <div class="choose-card">
+                <div class="icon-beans">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <h3>Premium Beans</h3>
+                <p>Freshly roasted Arabica beans for a rich and smooth taste.</p>
+            </div>
+
+            <div class="choose-card">
+                <div class="icon-beans">
+                    <i class="fa-solid fa-mug-hot"></i>
+                </div>
+                <h3>Expert Brewing</h3>
+                <p>Every cup is prepared with ultimate precision by skilled baristas.</p>
+            </div>
+
+            <div class="choose-card">
+                <div class="icon-beans">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+                <h3>Made With Love</h3>
+                <p>Crafted with genuine passion for every individual customer.</p>
+            </div>
+
+            <div class="choose-card">
+                <div class="icon-beans">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <h3>Fresh & Natural</h3>
+                <p>100% natural ingredients matching the highest premium quality standards.</p>
+            </div>
+        </div>
+       <div class="bottum-content">
+    <div class="left-content">
+        <h1 class="bottum-h1">MORE THAN JUST COFFEE</h1>
+        <p class="bottum-p">
+            We create moments. Whether it's your morning boost or a
+            <br>
+            peaceful evening break, we are here to make it special.
+        </p>
+
+        <button class="bottum-btn">LEARN MORE →</button>
+    </div>
+
+    <img src="bottum-bg.png" class="coffee-img" alt="">
+</div>
+    </section>
+
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-box">
+            <button class="close-btn">&times;</button>
+            <h2 class="modal-title">Checkout</h2>
+            <p class="modal-subtitle">You are ordering: <strong id="modalCoffeeName">Coffee</strong></p>
+            
+            <form id="checkoutForm" onsubmit="event.preventDefault();">
+                <div class="input-group">
+                    <label>Your Name</label>
+                    <input type="text" id="custName" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label>Delivery Address</label>
+                    <input type="text" id="custAddress" placeholder="Enter delivery address" required>
+                </div>
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Quantity</label>
+                        <input type="number" id="custQty" min="1" value="1" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Total Price</label>
+                        <div class="total-price-display" id="modalTotalPrice">$0.00</div>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal-box">
+            <button class="close-btn">&times;</button>
+            <h2 class="modal-title">Welcome Back</h2>
+            <p class="modal-subtitle">Login to your caffeine account</p>
+            
+            <form id="loginForm" onsubmit="event.preventDefault();">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="loginEmail" placeholder="example@gmail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="loginPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal-box">
+            <button class="close-btn">&times;</button>
+            <h2 class="modal-title">Create Account</h2>
+            <p class="modal-subtitle">Join us and get fresh updates & offers</p>
+            
+            <form id="signupForm" onsubmit="event.preventDefault();">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName" placeholder="John Doe" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="signupEmail" placeholder="example@gmail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Create Password</label>
+                    <input type="password" id="signupPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
