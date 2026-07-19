@@ -64,6 +64,20 @@ body {
     transition: all 0.3s ease;
 }
 
+.darkmode{
+    padding: 10px 15px 10px 15px;
+    border-radius: 50%;
+    border: 1px solid  #FFF8EE;
+    background-color: #869D7A;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.darkmode:hover{
+    background-color:#6b825f ;
+}
+ 
 .login {
     color: #ffffff;
     background-color: #869D7A;
@@ -290,6 +304,7 @@ body {
     color: #7A6B5D;
     line-height: 1.5;
 }
+
 
 /* ALL MODALS (COMMON CLEAN DESIGN) */
 .modal-overlay {
@@ -611,7 +626,7 @@ display:block;
 }
 
 .coffee-img{
-max-width:100%;
+display: none;
 }
 
 }
@@ -649,4 +664,115 @@ flex-direction:column;
 font-size:24px;
 }
 
+}
+/*==========================================
+        DARK MODE
+===========================================*/
+
+.dark-mode{
+    background-color: #121212;
+}
+.dark-mode header{
+    background-color: #121212;
+}
+.dark-mode header .logo{
+    color: #D4AF37;
+}
+.dark-mode .nav-list ul li a{
+    color:#6CA56C ;
+}
+.dark-mode .nav-list ul li a:hover{
+    color: #5A8F5A;
+}
+.dark-mode #loginBtn{
+    background-color: #6CA56C;
+    color: #FFFFFF;
+}
+.dark-mode #loginBtn:hover{
+    background-color: #5A8F5A;
+}
+.dark-mode #signupBtn{
+    background-color:#121212;
+    color:#6CA56C;
+    border-color: #6CA56C;
+}
+.dark-mode #signupBtn:hover{
+    color: #ffffff;
+    background-color: #6CA56C;
+}
+.dark-mode .heroHeading{
+    color: #D4AF37;
+}
+.heroText{
+    color:#bfbfbf;
+}
+.dark-mode .hero {
+    background-image: url("main-dark-BG.png");
+}
+/*-------------------------------
+    SECTION DARK MODE
+-------------------------------*/
+.dark-mode .featured-coffee{
+    background-color:#121212;
+}
+.dark-mode .section-head{
+    color: #D4AF37;
+}
+.dark-mode .HeadP{
+    color:#bfbfbf ;
+}
+.dark-mode .coffee-card{
+    background-color: #1E1E1E;
+    border-color: #2C2C2C;
+}
+.dark-mode .coffee-card:hover{
+    box-shadow: rgba(0, 0, 0, 0.6);
+}
+.dark-mode .coffee-card .order{
+    background-color: #6CA56C;
+}
+.dark-mode .coffee-card .order:hover{
+    background-color: #5A8F5A;
+}
+/*---------------------------
+    SECTION DARK MODE
+----------------------------*/
+.dark-mode .why-choose-us{
+    background-color: #121212;
+}
+.dark-mode .why-choose-us .sec2-h{
+    color:#D4AF37;
+}
+.dark-mode .why-choose-us .sec2-p{
+    color:#bfbfbf ;
+}
+.dark-mode .icon-beans{
+    color: #6ca56c;
+    background-color: #5c8d5c85;
+}
+.dark-mode .CHEOSE-H{
+    color:#D4AF37 ;
+}
+.dark-mode .CHEOSE-P{
+    color:#bfbfbf ;
+}
+.dark-mode .choose-card{
+    background-color:#1E1E1E;
+}
+
+.dark-mode .bottum-h1{
+    color:#D4AF37 ;
+}
+.dark-mode .bottum-p{
+    color: #bfbfbf;
+}
+.dark-mode .bottum-content{
+    background-color:#1E1E1E ;
+}
+.dark-mode .bottum-btn{
+    background-color:#6ca56c;
+    color: #ffffff;
+}
+.dark-mode .bottum-btn:hover{
+    background-color: #5A8F5A;
 }
