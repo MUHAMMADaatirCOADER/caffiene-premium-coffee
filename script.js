@@ -83,3 +83,7 @@ document.getElementById('signupForm').addEventListener('submit', () => {
     alert(`🚀 Account created successfully! Welcome to the family, ${name}.`);
     closeModal(signupModal);
 });
+
+function enableModes(){
+    document.body.classList.toggle("dark-mode");
+}
